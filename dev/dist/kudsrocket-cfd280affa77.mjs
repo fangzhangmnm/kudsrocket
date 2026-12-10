@@ -2,7 +2,7 @@
 var define_CORE_DIRS_default = { ppsspp: "./dist/core-602016aa4429/", mgba: "./dist/core-mgba-0eb982e32acb/" };
 
 // src/version.ts
-var APP_VERSION = "v0.2.15-2026-11-04";
+var APP_VERSION = "v0.2.16-2026-12-10";
 
 // src/app/config.ts
 var APP_ID = "kudsrocket";
@@ -20918,4 +20918,4 @@ boot().catch((e) => {
   console.error(e);
   banner(`\u542F\u52A8\u5931\u8D25\uFF1A${errorText(e)}`);
 });
-//# sourceMappingURL=kudsrocket-8c23117a1ce8.mjs.map
+//# sourceMappingURL=kudsrocket-cfd280affa77.mjs.map
